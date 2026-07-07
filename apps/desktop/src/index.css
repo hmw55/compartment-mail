@@ -1,0 +1,33 @@
+/* apps/desktop/src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Premium Global Theme Overrides */
+:root {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Lora", ui-serif, Georgia, serif;
+}
+
+body {
+  margin: 0;
+  background-color: #18181b; /* zinc-900 */
+  color: #f4f4f5; /* zinc-100 */
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Let's map your custom colors cleanly using utility layers */
+@layer utilities {
+  .bg-brand-primary {
+    background-color: #6366f1; /* Modern Indigo */
+  }
+  .hover\:bg-brand-hover:hover {
+    background-color: #4f46e5; /* Deep Indigo */
+  }
+  .text-brand-primary {
+    color: #6366f1;
+  }
+}

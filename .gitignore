@@ -1,0 +1,33 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories
+node_modules/
+dist/
+build/
+
+# IDE / Operating System files
+.JSX
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- PRIVACY & CONFIG SHIELD ---
+# Local SQLite database configurations
+*.db
+*.sqlite
+*.sqlite3
+
+# Local environment variable stores
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Tauri / Mobile specific build artifacts
+apps/desktop/src-tauri/target/
+apps/mobile/.expo/
